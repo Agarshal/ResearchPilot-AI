@@ -1,0 +1,42 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated indexes and caches
+*.faiss
+*.index
+cache/
+embeddings/
+
+# Logs
+*.log
+
+# Local model files
+models/
+*.gguf
+
+# Temporary files
+temp/
+tmp/
+
+data/papers/federated_learning.pdf
